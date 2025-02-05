@@ -6,7 +6,7 @@ EQ version 3, wip
 
 Note the amazing **forty decibel** rising ramp, RD's favorite!
 
-**MLP speaker**
+**DIY MLP speaker**
 
 Tested freq response. 30 ~~minutes~~ sweeplines later:
 ![0](https://github.com/user-attachments/assets/828ec9dc-918e-44e4-ae84-50492c6aef1a)
