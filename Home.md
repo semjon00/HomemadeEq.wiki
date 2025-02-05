@@ -1,3 +1,13 @@
+**Nobrand Pinkie Pie Headphones**
+
+EQ version 3, wip
+
+![PinkiePieHeadphones](https://github.com/user-attachments/assets/273cf342-29a3-487f-9c1d-c7cd845bd51f)
+
+Note the amazing **forty decibel** rising ramp, RD's favorite!
+
+**MLP speaker**
+
 Tested freq response. 30 ~~minutes~~ sweeplines later:
 ![0](https://github.com/user-attachments/assets/828ec9dc-918e-44e4-ae84-50492c6aef1a)
 ![1](https://github.com/user-attachments/assets/4e6586aa-9ec8-4757-be56-16ba71a25aef)
