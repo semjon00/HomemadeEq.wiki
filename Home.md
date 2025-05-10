@@ -26,3 +26,7 @@ Wait, sorry, wrong picture. This is the right picture:
 
 Also, this.
 ![image](https://github.com/user-attachments/assets/bdd40a29-1e05-4439-8054-f9c193a3e947)
+
+Other devices:
+[SamsungBroken.txt](https://github.com/user-attachments/files/20138596/SamsungBroken.txt)
+32band+9band in `easyeffects` -> AutoEQ (20 minute adventure)
